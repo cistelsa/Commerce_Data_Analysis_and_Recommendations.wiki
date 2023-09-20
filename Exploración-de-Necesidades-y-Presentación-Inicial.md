@@ -1,5 +1,9 @@
 ![Tipster](https://github.com/cistelsa/Commerce_Data_Analysis_and_Recommendations/blob/main/5.%20Sources/Images/tipster.jpg)
 
+
+
+
+***
 ### Presentación de Tipster
 
 ![Equipo Tipster](https://github.com/cistelsa/Commerce_Data_Analysis_and_Recommendations/blob/main/5.%20Sources/Images/equipo.png)
