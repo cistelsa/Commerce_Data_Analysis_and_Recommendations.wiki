@@ -51,5 +51,5 @@ buena forma de conocer su percepción sobre el servicio brindado .
 
 + <font color='##74A608'>**Tasa de Retencion del Cliente:**</font> Se trata de un porcentaje que mide cuántos clientes conserva una empresa al final de un plazo determinado, después de comparar la adquisición de nuevos clientes contra el número de clientes que se perdieron.
 
-### Toma Acción
+
 
