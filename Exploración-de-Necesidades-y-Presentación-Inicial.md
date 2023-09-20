@@ -1,4 +1,4 @@
-### Presentación de Tipster
+### Presentación de Tipster <![Tipster](https://github.com/cistelsa/Commerce_Data_Analysis_and_Recommendations/blob/main/5.%20Sources/Images/tipster.jpg) width="50px"/></h1>
 ![Equipo Tipster](https://github.com/cistelsa/Commerce_Data_Analysis_and_Recommendations/blob/main/5.%20Sources/Images/equipo.png)
 
 Como consultores de datos, centrados en el análisis del mercado del turismo estadounidense, presentamos a continuación el desarrollo de este proyecto. Nuestra misión es proporcionar a los clientes finales herramientas que les permitan mejorar sus campañas de marketing, tomar decisiones informadas sobre inversiones y ofrecer recomendaciones basadas en experiencias previas para sus usuarios.
