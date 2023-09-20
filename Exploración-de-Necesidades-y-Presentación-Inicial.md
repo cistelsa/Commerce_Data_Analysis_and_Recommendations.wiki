@@ -1,4 +1,4 @@
-#<h1 align=center>![Tipster](https://github.com/cistelsa/Commerce_Data_Analysis_and_Recommendations/blob/main/5.%20Sources/Images/tipster.jpg)</h1>
+![Tipster](https://github.com/cistelsa/Commerce_Data_Analysis_and_Recommendations/blob/main/5.%20Sources/Images/tipster.jpg)
 
 
 
