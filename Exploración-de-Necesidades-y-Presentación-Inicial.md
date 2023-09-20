@@ -29,7 +29,7 @@ Nuestra Aplicación ofrece a los clientes información precisa respecto a:
 
 >3. **Outsourcig Logístico:** identificamos áreas de mejora a partir de opiniones y calificaciones negativas, impulsando una experiencia de hospedaje más satisfactoria.
 
-
+![pipeline storytelling](https://user-images.githubusercontent.com/17438992/269022912-4a855049-005e-4eb4-8d6d-b5805534cd47.gif)
 ### Stack del Servicio
 
 ![pipeline tecnológico](https://user-images.githubusercontent.com/17438992/268349370-ab9595d7-7fb8-46d2-a36a-d04657369cef.gif)
