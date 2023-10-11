@@ -1,4 +1,4 @@
-# ![Tipster](https://github.com/cistelsa/Commerce_Data_Analysis_and_Recommendations/blob/main/5.%20Sources/Images/tipster.jpg)
+# ![Tipster](https://github.com/leydypenaloza/Commerce-Data-Analysis-and-Recommendations/blob/main/5_Sources/Images/tipster.jpg?raw=true)
 
 ***
 # ** <h1 align=center>Presentación de Tipster</h1>**
